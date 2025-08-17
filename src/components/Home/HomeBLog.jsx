@@ -12,7 +12,7 @@ const HomeBLog = () => {
     <section className='py-[128px]'>
         <Container>
             <H3Com className="font-poppins text-[48px] font-semibold">
-          Our Blog
+          Our Blog.
         </H3Com>
 
         <div className="flex flex-wrap gap-[40px] gap-y-[64px] pt-[48px]">
