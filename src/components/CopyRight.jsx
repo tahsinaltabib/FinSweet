@@ -1,13 +1,13 @@
 import React from 'react'
 import { Container } from 'react-bootstrap';
-import PtagCom from './PtagCom';
+import Ptag from './Ptag';
 
 const CopyRight = () => {
   return (
     <section className='py-[32px]'>
         <Container>
             <div className='flex justify-between'>
-                    <PtagCom className='mb-[0px] font-poppins text-[16px] font-medium'>Copyright 2022, Finsweet.com</PtagCom>
+                    <Ptag className='mb-[0px] font-poppins text-[16px] font-medium'>Copyright 2022, Finsweet.com</Ptag>
                 <div>
                     <ul className='flex flex-wrap gap-[32px] mb-0'>
                         <li className='font-poppins font-medium' >Home</li>
