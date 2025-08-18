@@ -1,9 +1,9 @@
 import React from 'react'
 
-const H3Com = ({className,children}) => {
+const H3tag = ({className,children}) => {
   return (
     <h3 className={className}>{children}</h3>
   )
 }
 
-export default H3Com
+export default H3tag

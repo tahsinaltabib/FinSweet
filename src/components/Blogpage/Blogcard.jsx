@@ -1,6 +1,6 @@
 import React from "react";
 import { Container } from "react-bootstrap";
-import H3Com from "./../H3Com";
+import H3tag from "./../H3tag";
 import BlogCard from "./../BlogCard";
 import Blogcard1 from "../../assets/Blogcard1.png";
 import Blogcard2 from "../../assets/Blogcard2.png";
@@ -13,9 +13,9 @@ const Blogcard = () => {
   return (
     <section className="pb-[128px]">
       <Container>
-        <H3Com className="text-center font-poppins text-[48px] font-semibold">
+        <H3tag className="text-center font-poppins text-[48px] font-semibold">
           Our Blog
-        </H3Com>
+        </H3tag>
 
         <div className="flex flex-wrap gap-[40px] gap-y-[64px] pt-[48px]">
           <BlogCard

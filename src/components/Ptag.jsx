@@ -1,6 +1,6 @@
 import React from 'react'
 
-const PtagCom = ({children,className}) => {
+const Ptag = ({children,className}) => {
   return (
     <p className={className}> 
         {children}
@@ -8,4 +8,4 @@ const PtagCom = ({children,className}) => {
   )
 }
 
-export default PtagCom
+export default Ptag

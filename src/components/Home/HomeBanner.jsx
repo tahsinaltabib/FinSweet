@@ -1,6 +1,6 @@
 import React from "react";
 import { Container, Row, Col } from "react-bootstrap";
-import PtagCom from "./../PtagCom";
+import Ptag from "./../Ptag";
 import Button from "./../Button";
 import Image from "./../Image";
 import Homebanimg from "../../assets/Homebanimg.png";
@@ -17,10 +17,10 @@ const HomeBanner = () => {
               <h1 className="text-white banner-heading leading-[74px] w-[490px] font-poppins text-[54px] font-semibold">
                 Building stellar websites for early startups
               </h1>
-              <PtagCom className="text-[#ffffffbb] pb-[48px]">
+              <Ptag className="text-[#ffffffbb] pb-[48px]">
                 Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
                 eiusmod tempor incididunt.
-              </PtagCom>
+              </Ptag>
               <div className="flex banner-btn-main items-center">
                 <Button className="bg-[#FCD980] banner-btn1 font-manrope py-[20px] px-[48px] text-[18px] rounded-[41px] font-semibold">
                   View our work

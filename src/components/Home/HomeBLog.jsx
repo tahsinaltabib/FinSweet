@@ -3,7 +3,7 @@ import HomeBloimg1 from '../../assets/Homeblogimg1.png'
 import HomeBloimg2 from '../../assets/Homeblogimg2.png'
 import HomeBloimg3 from '../../assets/Homeblogimg3.png'
 import { Container } from 'react-bootstrap';
-import H3Com from './../H3Com';
+import H3tag from './../H3tag';
 import BlogCard from './../BlogCard';
 
 
@@ -11,9 +11,9 @@ const HomeBLog = () => {
   return (
     <section className='py-[128px]'>
         <Container>
-            <H3Com className="font-poppins text-[48px] font-semibold">
+            <H3tag className="font-poppins text-[48px] font-semibold">
           Our Blog.
-        </H3Com>
+        </H3tag>
 
         <div className="flex flex-wrap gap-[40px] gap-y-[64px] pt-[48px]">
           <BlogCard

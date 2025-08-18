@@ -1,7 +1,7 @@
 import React from "react";
 import { Container, Row, Col, Accordion } from "react-bootstrap";
-import H3Com from "./../H3Com";
-import PtagCom from "./../PtagCom";
+import H3tag from "./../H3tag";
+import Ptag from "./../Ptag";
 
 const FuLast = () => {
   return (
@@ -9,12 +9,12 @@ const FuLast = () => {
       <Container>
         <Row>
           <Col lg={3}>
-            <H3Com className="font-poppins text-[38px] font-semibold leading-[56px] pb-[16px] ">
+            <H3tag className="font-poppins text-[38px] font-semibold leading-[56px] pb-[16px] ">
               Frequently asked question
-            </H3Com>
-            <PtagCom className="text-[#2405F2]">
+            </H3tag>
+            <Ptag className="text-[#2405F2]">
               Contact us for more info
-            </PtagCom>
+            </Ptag>
           </Col>
 
           <Col lg={{ span: 8, offset: 1 }}>

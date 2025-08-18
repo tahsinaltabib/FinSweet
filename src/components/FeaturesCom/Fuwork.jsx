@@ -7,8 +7,8 @@ import Fulogo4 from "../../assets/Fulogo4.png";
 import Fulogo5 from "../../assets/Fulogo5.png";
 import Fulogo6 from "../../assets/Fulogo6.png";
 import Image from "./../Image";
-import PtagCom from "./../PtagCom";
-import H3Com from "./../H3Com";
+import Ptag from "./../Ptag";
+import H3tag from "./../H3tag";
 import Fucard from "./../Fucard";
 import Fuicon1 from "../../assets/Fuicon1.png";
 import Fuicon2 from "../../assets/Fuicon2.png";
@@ -21,8 +21,8 @@ const Fuwork = () => {
         <Row className="items-center">
           <Col lg={2}>
             <div>
-              <H3Com className="pt-0">100.000+</H3Com>
-              <PtagCom>Figma Users</PtagCom>
+              <H3tag className="pt-0">100.000+</H3tag>
+              <Ptag>Figma Users</Ptag>
             </div>
           </Col>
           <Col lg={10}>
@@ -37,9 +37,9 @@ const Fuwork = () => {
         </Row>
 
         <div className="text-center pt-[96px]">
-          <H3Com className="font-poppins font-semibold text-[48px] w-[700px] pb-[48px] inline-block">
+          <H3tag className="font-poppins font-semibold text-[48px] w-[700px] pb-[48px] inline-block">
             The benefits of working with our team
-          </H3Com>
+          </H3tag>
         </div>
 
         <div className="flex justify-between">

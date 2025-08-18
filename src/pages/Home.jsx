@@ -1,5 +1,4 @@
 import React from 'react'
-import Navber from '../components/Home/Navber';
 import HomeBanner from './../components/Home/HomeBanner';
 import HomeWork from './../components/Home/HomeWork';
 import HomeProject from '../components/Home/HomeProject'

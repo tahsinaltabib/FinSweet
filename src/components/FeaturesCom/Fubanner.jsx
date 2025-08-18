@@ -1,6 +1,6 @@
 import React from 'react'
 import { Container,Row,Col } from 'react-bootstrap';
-import PtagCom from './../PtagCom';
+import Ptag from './../Ptag';
 import Button from './../Button';
 import Fubannerimg from '../../assets/Fubanner.png'
 import Image from './../Image';
@@ -13,7 +13,7 @@ const Fubanner = () => {
                 <Col lg={5}>
                    <div>
                     <h2 className='text-[54px] font-poppins font-semibold pb-[32px] text-white' >All the features you need</h2>
-                    <PtagCom className='text-white pb-[32px]'>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</PtagCom>
+                    <Ptag className='text-white pb-[32px]'>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</Ptag>
                     <Button className='text-black font-poppins text-[18px] font-semibold bg-[#FCD980] py-[16px] px-[44px] rounded-[41px]'>View Pricing</Button>
                    </div>
                 

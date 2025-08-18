@@ -1,7 +1,7 @@
 import React from "react";
 import { Container, Form, Row, Col } from "react-bootstrap";
-import H3Com from "./../H3Com";
-import PtagCom from "./../PtagCom";
+import H3tag from "./../H3tag";
+import Ptag from "./../Ptag";
 import './form.css'
 import Button from '../Button';
 
@@ -10,13 +10,13 @@ const FormCom = () => {
     <section className="pb-[128px]">
       <Container>
         <div className="text-center pt-[128px]">
-          <H3Com className="text-[48px] font-poppins font-semibold pb-[16px]">
+          <H3tag className="text-[48px] font-poppins font-semibold pb-[16px]">
             Contact Us
-          </H3Com>
-          <PtagCom className="font-poppins w-[500px] inline-block pb-[64px] ">
+          </H3tag>
+          <Ptag className="font-poppins w-[500px] inline-block pb-[64px] ">
             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
             eiusmod tempor incididunt ut labore.
-          </PtagCom>
+          </Ptag>
         </div>
 
         <div className="w-[1061px] mx-auto px-[76px] py-[55px] bg-[#F4F6FC]">

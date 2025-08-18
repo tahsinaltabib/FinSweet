@@ -1,7 +1,7 @@
 import React from "react";
 import { Container, Row, Col } from "react-bootstrap";
 import PtagCom from "./../PtagCom";
-import H3Com from "./../H3Com";
+import H3tag from "./../H3tag";
 import Fucard from "./../Fucard";
 import HomeCicon from "../../assets/HomCicon.png";
 import HomeCicon2 from "../../assets/HomCicon2.png";
