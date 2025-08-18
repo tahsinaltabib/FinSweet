@@ -2,8 +2,8 @@ import React from "react";
 import { Container, Row, Col, Form } from "react-bootstrap";
 import Image from "./../Image";
 import Formimg from "../../assets/Formimgh.png";
-import H3Com from "./../H3Com";
-import PtagCom from "./../PtagCom";
+import H3tag from "./../H3tag";
+import Ptag from "./../Ptag";
 import Button from "./../Button";
 
 const Homefrom = () => {
@@ -15,27 +15,27 @@ const Homefrom = () => {
             <div className="fromhoveranim">
               <Image src={Formimg} />
               <div className="py-[96px] pl-[96px] home-hover bg-[#1c1e537e] fromhovertext">
-                <H3Com className="font-poppins hover-img-text text-white text-[54px] pb-[24px] font-semibold w-[480px] leading-[75px]">
+                <H3tag className="font-poppins hover-img-text text-white text-[54px] pb-[24px] font-semibold w-[480px] leading-[75px]">
                   Building stellar websites for early startups
-                </H3Com>
-                <PtagCom className="font-poppins hover-pera-text text-[16px] text-white font-medium w-[460px]">
+                </H3tag>
+                <Ptag className="font-poppins hover-pera-text text-[16px] text-white font-medium w-[460px]">
                   Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
                   do eiusmod tempor incididunt ut labore et dolore magna aliqua
                   ut enim.
-                </PtagCom>
+                </Ptag>
               </div>
             </div>
           </Col>
 
           <Col className="z-10" lg={6}>
             <div className="bg-[#1C1E53] pt-[96px] form-main pl-[96px] pr[96px]">
-              <H3Com className="font-poppins text-[32px] pb-[16px] font-medium text-white">
+              <H3tag className="font-poppins text-[32px] pb-[16px] font-medium text-white">
                 Send inquiry
-              </H3Com>
-              <PtagCom className="text-white form-pera font-manrope text-[16px] pb-[25px] font-medium leading-[28px] w-[400px]">
+              </H3tag>
+              <Ptag className="text-white form-pera font-manrope text-[16px] pb-[25px] font-medium leading-[28px] w-[400px]">
                 Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
                 eiusmod tempor incididunt ut labore.
-              </PtagCom>
+              </Ptag>
 
               <div className="w-[415px] form-part">
                 <Form>

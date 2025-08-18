@@ -1,7 +1,7 @@
 import React from "react";
 import { Container, Row, Col } from "react-bootstrap";
-import H3Com from "./../H3Com";
-import PtagCom from "./../PtagCom";
+import H3tag from "./../H3tag";
+import Ptag from "./../Ptag";
 import Button from "./../Button";
 import { FaArrowRightLong } from "react-icons/fa6";
 import HomeWorkCard from "./../HomeWorkCard";
@@ -17,13 +17,13 @@ const HomeWork = () => {
         <Row>
           <Col lg={4}>
             <div className="heading-part">
-              <H3Com className="font-poppins work-heading text-[48px] font-semibold pb-[16px]">
+              <H3tag className="font-poppins work-heading text-[48px] font-semibold pb-[16px]">
                 How we work
-              </H3Com>
-              <PtagCom className="font-poppins text-[16px] font-normal pb-[16px]">
+              </H3tag>
+              <Ptag className="font-poppins text-[16px] font-normal pb-[16px]">
                 Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
                 eiusmod tempor.
-              </PtagCom>
+              </Ptag>
               <div className="work-btn">
                 <Button className="flex items-center gap-[10px] text-[#2405F2]">
                   Get in touch with us <FaArrowRightLong />{" "}

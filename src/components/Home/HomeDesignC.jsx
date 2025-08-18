@@ -1,6 +1,6 @@
 import React from "react";
 import { Container, Row, Col } from "react-bootstrap";
-import PtagCom from "./../PtagCom";
+import Ptag from "./../Ptag";
 import H3tag from "./../H3tag";
 import Fucard from "./../Fucard";
 import HomeCicon from "../../assets/HomCicon.png";
@@ -15,12 +15,12 @@ const HomeDesignC = () => {
     <section className="py-[128px] bg-[#F4F6FC] design-section">
       <Container>
         <div className="text-center pb-[47px]">
-          <PtagCom className="font-poppins font-medium pb-[12px]">
+          <Ptag className="font-poppins font-medium pb-[12px]">
             Features
-          </PtagCom>
-          <H3Com className="w-[630px]  design-heading inline-block font-poppins text-[48px] font-semibold">
+          </Ptag>
+          <H3tag className="w-[630px]  design-heading inline-block font-poppins text-[48px] font-semibold">
             Design that solves problems, one product at a time
-          </H3Com>
+          </H3tag>
         </div>
         <Row className="gap-y-[24px]">
           <div className="design-card-main flex flex-wrap gap-y-[20px]">
